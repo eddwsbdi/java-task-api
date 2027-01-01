@@ -70,5 +70,4 @@ java-task-api/
 - Unit tests with JUnit
 - Move to Maven or Gradle and split the code into several classes
 
-## License
-MIT
+
